@@ -1,5 +1,10 @@
 # Frostline Curling — Aurora Sheet Championship
 
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/makoryyy-ctrl/frostline-curling/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/makoryyy-ctrl/frostline-curling/reward.svg)
+
+Entered in the make.fun competition [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125).
 A complete, original curling game that plays offline in a desktop browser
 from its own static files. No network requests, no assets: every pixel is
 drawn in code on a canvas and every sound is synthesised with WebAudio.
